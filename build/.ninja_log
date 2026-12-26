@@ -1,0 +1,6 @@
+# ninja log v7
+17	414	8199817312177845	CMakeFiles/ShadowEngine.dir/src/Geometry.cpp.obj	7c5e2c34de519ba8
+35	500	8199817312412757	CMakeFiles/ShadowEngine.dir/src/Renderer.cpp.obj	1f5c73b3798b1de4
+6	531	8199817312090275	CMakeFiles/ShadowEngine.dir/src/main.cpp.obj	4f8225c5eea0f87e
+26	1060	8199817312316549	CMakeFiles/ShadowEngine.dir/src/LightEngine.cpp.obj	acf06135d6c31fdb
+1060	1424	8199817322666069	ShadowEngine.exe	25ca41991d52ee32
