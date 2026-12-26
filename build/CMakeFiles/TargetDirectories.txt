@@ -1,0 +1,3 @@
+D:/GithubRepos/ShadowEngine/build/CMakeFiles/ShadowEngine.dir
+D:/GithubRepos/ShadowEngine/build/CMakeFiles/edit_cache.dir
+D:/GithubRepos/ShadowEngine/build/CMakeFiles/rebuild_cache.dir
