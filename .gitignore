@@ -1,0 +1,11 @@
+build/
+out/
+bin/
+.vs/
+.vscode/
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+compile_commands.json
